@@ -1,5 +1,7 @@
 # httputils
 
+**THIS REPO HAS BEEN ARCHIVED. DEVELOPMENT CONTINUES ON https://codeberg.org/halimath/httputils**
+
 Utilities for implementing HTTP services in [Go](https://golang.org)
 
 ![CI Status][ci-img-url] [![Go Report Card][go-report-card-img-url]][go-report-card-url] [![Package Doc][package-doc-img-url]][package-doc-url] [![Releases][release-img-url]][release-url]
